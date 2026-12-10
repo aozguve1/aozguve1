@@ -20,7 +20,7 @@ Curious about how we can make AI smarter, safer, and more efficient.
 
 ### Let's connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/abdullah-ozguven-aa7167256/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/salih-ozguven-aa7167256/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:abdullahsalihozguven@gmail.com)
 
 ---
