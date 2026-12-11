@@ -1,9 +1,6 @@
 
 # Hey, I'm Salih! 👋
 
-AI Researcher & Engineer interested in machine intelligence,
-computer vision, and robust learning systems.
-
 Binghamton University × Istanbul Technical University  
 Currently exploring adaptive inference and multi-agent systems.  
 Curious about how we can make AI smarter, safer, and more efficient.
